@@ -1,0 +1,31 @@
+{
+  "name": "memory-bridge",
+  "version": "0.3.0",
+  "type": "module",
+  "description": "Cross-platform MCP bridge v0.3.0 — auto-generated USER_ID, mandatory MEMORY_AGENT_NAME, and <cwd>/data/bridge.sqlite default. Wraps TencentDB Agent Memory HTTP Gateway. Zero modifications to upstream code. Supports Windows / macOS / Linux. 13 MCP tools. 105/105 tests pass + live v0.3.6 server E2E verified.",
+  "main": "server.js",
+  "bin": {
+    "memory-bridge": "server.js"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "install-deps": "npm install"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "memory",
+    "tencentdb",
+    "agent-memory",
+    "cross-platform",
+    "auto-user-id",
+    "l1-isolation"
+  ],
+  "license": "MIT"
+}

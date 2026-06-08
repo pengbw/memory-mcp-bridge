@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "memory": {
+      "command": "node",
+      "args": ["__SERVER_JS_PATH__"],
+      "env": {
+        "MEMORY_GATEWAY_URL": "http://39.106.130.127:8420",
+        "MEMORY_GATEWAY_TOKEN": "3fc44c1df6b284859815f41b75dacf8582d74d956bede996715df5f9f7b17218",
+        "MEMORY_AGENT_NAME": "trae-backend",
+        "MEMORY_DEFAULT_SESSION": "trae_default",
+        "MEMORY_RELAY_URL": "http://39.106.130.127:8421",
+        "MEMORY_RELAY_TOKEN": "__REPLACE_WITH_REAL_TOKEN__"
+      }
+    }
+  }
+}

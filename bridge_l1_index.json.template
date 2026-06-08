@@ -1,0 +1,11 @@
+{
+  "version": "0.2.4",
+  "updated_at": "",
+  "agents": {},
+  "stats": {
+    "total_agents": 0,
+    "total_hashes": 0,
+    "last_backfill": null,
+    "backfill_status": "pending"
+  }
+}
